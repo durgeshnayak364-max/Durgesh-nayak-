@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Durgesh Nayak - Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#bec6e0",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f7f9fb",
+                    "on-secondary-fixed-variant": "#004c69",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#75859d",
+                    "surface-container-highest": "#e0e3e5",
+                    "outline-variant": "#c6c6cd",
+                    "primary-container": "#131b2e",
+                    "primary-fixed": "#dae2fd",
+                    "on-background": "#191c1e",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "primary": "#000000",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-tint": "#565e74",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#0b1c30",
+                    "tertiary": "#000000",
+                    "inverse-surface": "#2d3133",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "tertiary-fixed": "#d3e4fe",
+                    "surface-container-high": "#e6e8ea",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-primary-container": "#7c839b",
+                    "surface-container": "#eceef0",
+                    "on-surface": "#191c1e",
+                    "outline": "#76777d",
+                    "surface": "#f7f9fb",
+                    "on-secondary-fixed": "#001e2c",
+                    "surface-dim": "#d8dadc",
+                    "secondary": "#00668a",
+                    "secondary-container": "#40c2fd",
+                    "on-surface-variant": "#45464d",
+                    "on-tertiary-fixed": "#0b1c30",
+                    "surface-bright": "#f7f9fb",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#c4e7ff",
+                    "on-tertiary-fixed-variant": "#38485d",
+                    "on-primary-fixed": "#131b2e",
+                    "secondary-fixed-dim": "#7bd0ff",
+                    "tertiary-fixed-dim": "#b7c8e1",
+                    "on-secondary-container": "#004d6a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "2rem",
+                    "container-max": "1280px",
+                    "stack-gap": "1.5rem",
+                    "margin-mobile": "1rem",
+                    "gutter": "1.5rem",
+                    "section-gap": "8rem"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Inter"
+                    ],
+                    "display": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "\"Source Sans 3\""
+                    ],
+                    "label-md": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "\"Source Sans 3\""
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "2rem",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display": [
+                            "4.5rem",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "800"
+                            }
+                    ],
+                    "headline-lg": [
+                            "3rem",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-md": [
+                            "1rem",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-md": [
+                            "0.875rem",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "2.25rem",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "1.25rem",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .hover-reveal {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .hover-reveal:hover {
+            transform: scale(1.02);
+            box-shadow: 0px 10px 15px -3px rgba(15, 23, 42, 0.05);
+        }
+        .nav-backdrop {
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 w-full bg-surface/80 nav-backdrop border-b border-outline-variant/30 shadow-sm transition-all duration-200">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="text-label-md font-label-md font-bold tracking-tight text-primary hover:opacity-80 transition-opacity duration-200" href="#">Durgesh Nayak</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 transition-colors cubic-bezier(0.4, 0, 0.2, 1) duration-200" href="#home">Home</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors cubic-bezier(0.4, 0, 0.2, 1) duration-200" href="#about">About</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors cubic-bezier(0.4, 0, 0.2, 1) duration-200" href="#projects">Projects</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors cubic-bezier(0.4, 0, 0.2, 1) duration-200" href="#contact">Contact</a>
+</div>
+<a class="hidden md:inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-4 py-2 rounded hover:bg-tertiary-container transition-colors duration-200" href="#contact">
+                Resume
+            </a>
+<!-- Mobile Menu Button (simplified for one-page) -->
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="min-h-[819px] flex flex-col justify-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-section-gap" id="home">
+<div class="max-w-3xl">
+<p class="font-label-md text-label-md text-secondary mb-4 uppercase tracking-wider">Frontend Developer &amp; UI Designer</p>
+<h1 class="font-display text-display md:text-display text-primary mb-6 leading-tight">
+                    Hi, I'm Durgesh Nayak.<br/>
+<span class="text-outline">I build digital experiences.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">
+                    Specializing in creating clean, accessible, and high-performance web applications that bridge the gap between complex engineering and intuitive design.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-tertiary-container transition-colors duration-200" href="#projects">
+                        View Projects
+                    </a>
+<a class="inline-flex items-center justify-center border border-primary text-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-surface-container-low transition-colors duration-200" href="#contact">
+                        Contact Me
+                    </a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="bg-surface-container-lowest py-section-gap border-y border-outline-variant/20" id="about">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4 mb-8 md:mb-0">
+<h2 class="font-headline-lg text-headline-lg md:text-headline-lg text-primary sticky top-24">About Me</h2>
+</div>
+<div class="md:col-span-8">
+<div class="prose prose-lg text-on-surface-variant space-y-6 mb-12">
+<p class="font-body-lg text-body-lg">
+                                I am a passionate developer and designer focused on crafting modern, scalable web interfaces. My approach combines technical rigor with a deep appreciation for minimalist, user-centric design.
+                            </p>
+<p class="font-body-md text-body-md">
+                                With a strong foundation in modern JavaScript frameworks and CSS architecture, I strive to write clean, maintainable code while delivering exceptional user experiences. I believe that good design is invisible and great engineering should feel effortless to the user.
+                            </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 text-xl">Core Skills</h3>
+<ul class="space-y-3">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Frontend Development (React, Vue, Vanilla JS)</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>UI/UX Design Systems &amp; Tailwind CSS</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Responsive &amp; Accessible Layouts</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Complex Problem Solving &amp; Architecture</span>
+</li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 text-xl">Tech Stack</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">JavaScript (ES6+)</span>
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">TypeScript</span>
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">React</span>
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">Next.js</span>
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">Tailwind CSS</span>
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">Figma</span>
+<span class="bg-surface-container text-on-surface-variant font-label-md text-label-md px-3 py-1 rounded-full text-sm border border-outline-variant/30">Git</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="projects">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg md:text-headline-lg text-primary mb-4">Featured Projects</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A selection of recent work focusing on clean interfaces and robust functionality.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Project Card 1 -->
+<div class="group bg-surface-container-lowest rounded-lg border border-outline-variant/30 overflow-hidden hover-reveal flex flex-col h-full">
+<div class="h-64 bg-surface-container-low overflow-hidden relative">
+<img alt="Project Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A high-resolution screenshot of a modern enterprise dashboard interface with dark mode charts, data tables, and a sleek sidebar navigation, set against a pristine, light minimal background environment to emphasize professional software design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlEL4fIr00znEtqeRDxgZz_GliA_hTkFOzoUuV4YinOp299gq9IBnZHwwuYAy904r97tbtQzttXS-xC_sbx865rav-ZDWBxDwgbNQYlzNNA2vFetazp6g4Gw8YKgBUv6RDcvzjCZ6mbrVi5hdfy1YayI9nsv8zP_TdR1nwM5k72zYKXRwxB9TSMaLt0JDSn-wD3m5aRPoghLDU8BrHgOsyFQw86yhJ9ZDUkWOdFW4sq4-YT7wTcEFm"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex gap-2 mb-3">
+<span class="font-label-md text-label-md text-secondary bg-secondary-fixed/20 px-2 py-0.5 rounded text-xs">React</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-2 py-0.5 rounded text-xs">Data Viz</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary text-2xl mb-2">Enterprise Analytics Dashboard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            A comprehensive data visualization platform designed for financial analysts. Built with complex state management to handle real-time data streams while maintaining a 60fps rendering performance.
+                        </p>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md text-primary hover:text-secondary transition-colors mt-auto w-fit" href="#">
+                            View Project <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group bg-surface-container-lowest rounded-lg border border-outline-variant/30 overflow-hidden hover-reveal flex flex-col h-full">
+<div class="h-64 bg-surface-container-low overflow-hidden relative">
+<img alt="Project Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A clean, minimalist e-commerce storefront mockup displayed on an angled isometric device screen. The interface features large high-quality product photography, crisp typography, and generous whitespace, conveying a premium shopping experience in a modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrhx8GKikdhZ3KSdECT376kOSSe9qdxabXaDj-k4EODuwD82ivL2WXsJxxFcde1B7OTkBBGDm9mvEjUcoXvUWyGBT9-jGMSGde4sdimVsp0vW46RI6VCIsMM4n1bNNq3cabVrfOoz5XkzHAOLXtG26aHqOBAu7kXzn8e8z0prtLSy8gca4ymmFRW-TZ0w1jn-_S4z8cHY9I-JumqwrKpfXJXzSY8HD_hcbh_A3MYpSRkvh8I9lU_mm"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex gap-2 mb-3">
+<span class="font-label-md text-label-md text-secondary bg-secondary-fixed/20 px-2 py-0.5 rounded text-xs">Next.js</span>
+<span class="font-label-md text-label-md text-on-surface-variant bg-surface-container px-2 py-0.5 rounded text-xs">E-Commerce</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary text-2xl mb-2">Premium Retail Storefront</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            A highly optimized, headless e-commerce solution focused on ultra-fast load times and a seamless checkout experience. Implements a bespoke design system for brand consistency.
+                        </p>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md text-primary hover:text-secondary transition-colors mt-auto w-fit" href="#">
+                            View Project <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="bg-primary text-on-primary py-section-gap" id="contact">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+<h2 class="font-display text-display md:text-display mb-6">Let's build something.</h2>
+<p class="font-body-lg text-body-lg text-outline-variant max-w-2xl mx-auto mb-10">
+                    Currently open for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                </p>
+<a class="inline-block text-2xl md:text-4xl font-headline-md font-bold mb-12 hover:text-secondary-fixed-dim transition-colors border-b border-transparent hover:border-secondary-fixed-dim pb-1" href="mailto:durgeshnayak364@gmail.com">
+                    durgeshnayak364@gmail.com
+                </a>
+<div class="flex justify-center gap-6">
+<a class="inline-flex items-center justify-center bg-surface text-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-surface-variant transition-colors duration-200" href="#">
+                        LinkedIn
+                    </a>
+<a class="inline-flex items-center justify-center border border-outline-variant text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-primary-container transition-colors duration-200" href="#">
+                        GitHub
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-low border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="font-headline-md text-headline-md font-bold text-on-surface">
+                Durgesh Nayak
+            </div>
+<div class="font-body-md text-body-md text-on-surface-variant">
+                © 2024 Durgesh Nayak. Built with precision.
+            </div>
+<div class="flex gap-6 font-label-md text-label-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="mailto:durgeshnayak364@gmail.com">Email</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 ease-in-out" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple active nav state logic based on scroll position could be added here
+        // For static rendering, 'Home' is set as active by default in the TopNavBar html.
+    </script>
+</body></html>
